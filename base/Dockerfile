@@ -44,7 +44,7 @@ RUN \
         musl=1.2.6-r3 \
     \
     && apk add --no-cache \
-        bash=5.3.9-r1 \
+        bash=5.3.9-r2 \
         curl=8.23.0-r0 \
         jq=1.8.2-r0 \
         tzdata=2026f-r0 \
